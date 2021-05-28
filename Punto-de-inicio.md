@@ -1,0 +1,9 @@
+Sean bienvenidos al Salón de juegos del grupo Proyecto X S. A.
+Aquí podreis encontar un par de juegos para pasar un buen rato con los amigos. Nuestra idea inicial fué crear un pequeño espacio en el que evadirse y disfrutar. Al principio nuestra idea era crear una ruleta de casino y un escaperoom, pero sustituimos la idea de la ruleta por un blackjack ya que creíamos que era mucho mas emocionante.
+
+Al comienzo del programa encontrareis una breve bienvenida, para continuar solo debe pulsar la tecla ENTER, será el botón avanzar/aceptar en el programa. El siguiente paso consiste en seleccionar el número de jugadores que van a participar, se pedirá el nombre de usuario con el que quieran ser referidos a lo largo de la ejecución del programa, además, deberán definir la cantidad monetaria inicial con la que desean jugar. Esta cantidad deberá de ser un número entero.
+
+Usted ya estaría en el menú principal del programa, tendrá tres opciones a elegir. La primera es jugar al Blackjack, la segunda jugar al Escaperoom y la tercera cerrará el programa. Para seleccionar opciones en el programa deberá pulsar el número de la opción que desea y pulsar ENTER.
+Sí pulsa 1 irá al menú Blackjack donde tendrá 6 opciones distintas. Si decide JUGAR empezará el juego. Sí decide COMPROBAR EL DINERO mostrará el dinero de cada jugador. Sí decide RANKING mostrará el historial de partidas (solo muestra información si se ha jugado antes). Sí decide REGLAS DEL BLACJKACK mostrará las reglas específicas por las que se rige este juego . Sí decide VOLVER AL MENÚ PRINCIPAL volverá a la pantalla anterior. Sí decide SALIR DEL PROGRAMA aparecerá una despedida y se cerrará la pestaña.
+Sí pulsa 2 entrará al menú del Escaperoom. Si pulsa 1 COMENZARÁ su partida. Si pulsa 2 VOLVERÁ AL MENÚ PRINCIPAL. Sí pulsa 3 SALDRÁ DEL PROGRAMA.
+
