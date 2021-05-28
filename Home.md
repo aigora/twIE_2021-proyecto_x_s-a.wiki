@@ -1,4 +1,4 @@
-### Bienvenido a la wiki twIE_2021-proyecto_x_s-a wiki!
+# Bienvenido a la wiki twIE_2021-proyecto_x_s-a wiki!
 
 ![](https://github.com/aigora/twIE_2021-proyecto_x_s-a/blob/master/logo.png)
 
