@@ -60,6 +60,13 @@
 ### Para acabar se pregunta si se quiere volver a jugar
 ![](https://github.com/aigora/twIE_2021-proyecto_x_s-a/blob/master/Im%C3%A1genes%20wiki/et.10.png)
 
+# ESCAPE ROOM
+
+### El otro encanto de este proyecto es su segundo juego, el Escape Room
+
+### La historia avanzas en función de las decisiones que tomes.
+
+### Pero intenta tomar la decisión correcta, o podría significar un Game Over,
 
 
 
