@@ -62,11 +62,13 @@
 
 # ESCAPE ROOM
 
+### Opción 2
+![](https://github.com/aigora/twIE_2021-proyecto_x_s-a/blob/master/Im%C3%A1genes%20wiki/Esc_Room_1.png)
 ### El otro encanto de este proyecto es su segundo juego, el Escape Room
-
+![](https://github.com/aigora/twIE_2021-proyecto_x_s-a/blob/master/Im%C3%A1genes%20wiki/Esc_Room_2.png)
 ### La historia avanzas en función de las decisiones que tomes.
-
+![](https://github.com/aigora/twIE_2021-proyecto_x_s-a/blob/master/Im%C3%A1genes%20wiki/Esc_Room_3.png)
 ### Pero intenta tomar la decisión correcta, o podría significar un Game Over,
-
+![](https://github.com/aigora/twIE_2021-proyecto_x_s-a/blob/master/Im%C3%A1genes%20wiki/Esc_Room_4.png)
 
 
